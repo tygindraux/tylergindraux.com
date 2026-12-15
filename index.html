@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tyler Gindraux, service designer</title>
-<meta name="description" content="Tyler Gindraux is a service designer in Brooklyn who helps organizations cut through complexity and make change stick.">
+<title>Tyler Gindraux – Strategy, service design, and product</title>
+<meta name="description" content="Tyler Gindraux leads strategy, service design, and product from Brooklyn, NY. She helps teams turn complexity into clear decisions and services that work.">
 <link rel="canonical" href="https://tylergindraux.com/">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tylergindraux.com/">
-<meta property="og:title" content="Tyler Gindraux, service designer">
-<meta property="og:description" content="Tyler Gindraux is a service designer in Brooklyn who helps organizations cut through complexity and make change stick.">
+<meta property="og:title" content="Tyler Gindraux – Strategy, service design, and product">
+<meta property="og:description" content="Tyler Gindraux leads strategy, service design, and product from Brooklyn, NY. She helps teams turn complexity into clear decisions and services that work.">
 <meta property="og:image" content="https://tylergindraux.com/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -97,6 +97,14 @@ h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:300;letter-spacing:-.0
 .q figcaption{margin-top:14px;font-size:14.5px;display:flex;gap:8px;align-items:baseline}
 .q figcaption .dot{width:9px;height:9px}
 .q figcaption span{color:var(--soft)}
+.quotes{grid-template-columns:minmax(0,1fr)}
+.quotes>.q:nth-child(1) blockquote{font-style:italic;font-size:clamp(38px,6vw,80px);line-height:1.08;letter-spacing:-.02em;max-width:16em;text-wrap:balance}
+.quotes>.q:nth-child(2){display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 clamp(16px,3vw,36px);align-items:start;border-top:1px solid var(--rule);padding-top:clamp(24px,3vw,40px)}
+.quotes>.q:nth-child(2)::before{content:"";grid-row:1 / span 2;width:clamp(40px,5vw,64px);height:clamp(40px,5vw,64px);background:var(--dot);-webkit-mask:var(--ast) center/contain no-repeat;mask:var(--ast) center/contain no-repeat;margin-top:.2em}
+.quotes>.q:nth-child(2) blockquote{font-size:clamp(26px,3.4vw,44px);line-height:1.12;max-width:20em}
+#homeQuote2>.q{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 clamp(16px,3vw,36px);align-items:start}
+#homeQuote2>.q::before{content:"";grid-row:1 / span 2;width:clamp(48px,6vw,76px);height:clamp(32px,4vw,51px);background:var(--dot);-webkit-mask:var(--arrow) center/contain no-repeat;mask:var(--arrow) center/contain no-repeat;margin-top:.25em}
+#homeQuote2>.q blockquote{font-style:normal;font-size:clamp(26px,3.4vw,44px);line-height:1.12;letter-spacing:-.01em;max-width:20em}
 
 /* writing list */
 .posts{list-style:none;margin:0;padding:0}
@@ -105,6 +113,7 @@ h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:300;letter-spacing:-.0
 .posts a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px;align-items:baseline;padding:16px 0;text-decoration:none}
 .posts .t{font-family:Newsreader,Georgia,serif;font-size:clamp(20px,2vw,26px);font-weight:300;line-height:1.2}
 .posts .d{font-size:14px;color:var(--soft);white-space:nowrap}
+.posts .via{display:block;font-family:"Instrument Sans",system-ui,sans-serif;font-size:14px;color:var(--soft);margin-top:4px}
 .posts a:hover .t{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em;text-decoration-color:var(--dot)}
 .year{font:500 14px/1.4 "Instrument Sans",system-ui,sans-serif;letter-spacing:0;color:var(--soft);padding:22px 0 4px;border-top:1px solid var(--hair);margin:0}
 
@@ -120,6 +129,7 @@ footer{background:var(--foot);color:var(--footink);margin-top:clamp(56px,8vw,120
 footer .grid{row-gap:28px}
 footer a{color:var(--footink)}
 footer .big{font-family:Newsreader,Georgia,serif;font-weight:300;font-size:clamp(26px,3vw,40px);line-height:1.1}
+footer .big .tag{display:block;margin-top:.7em;font-family:"Instrument Sans",system-ui,sans-serif;font-style:normal;font-weight:400;font-size:17px;line-height:1.45;letter-spacing:0;color:#dcd7cf}
 footer ul{list-style:none;margin:0;padding:0;line-height:2}
 footer .small{grid-column:1 / -1;border-top:1px solid #3a3835;padding-top:16px;font-size:13.5px;color:#b3aea6;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 
@@ -261,6 +271,8 @@ footer .small{grid-column:1 / -1;border-top:1px solid #3a3835;padding-top:16px;f
 .ab-callout blockquote{margin:0;font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:300;font-size:clamp(28px,3.6vw,46px);line-height:1.14;letter-spacing:-.02em;max-width:22em;text-wrap:balance}
 .ab-callout figcaption{display:flex;align-items:center;gap:10px;margin-top:18px;font-size:15px}
 .ab-callout figcaption .ast{width:16px;height:16px}
+.ab-callout{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 clamp(14px,2.4vw,28px);align-items:start}
+.ab-callout::before{content:"";grid-row:1 / span 2;width:clamp(36px,5vw,64px);aspect-ratio:3/2;background:var(--dot);-webkit-mask:var(--arrow) center/contain no-repeat;mask:var(--arrow) center/contain no-repeat;margin-top:.35em}
 .ab-callout figcaption b{font-weight:500}
 .ab-callout figcaption span:not(.ast){color:var(--soft)}
 @media (max-width:720px){.ab-main{grid-template-columns:minmax(0,1fr)}.ab-main .ab-photo{grid-row:1;width:min(70%,300px);justify-self:start;margin:4px 0 12px 4%}}
@@ -319,6 +331,13 @@ footer .small{grid-column:1 / -1;border-top:1px solid #3a3835;padding-top:16px;f
 .roles .ladder span{display:block;font-size:14.5px;color:var(--soft);margin-top:2px}
 .roles .pts{list-style:none;margin:12px 0 0;padding:0;max-width:38em}
 .roles .pts li{display:block;border:0;padding:0 0 0 18px;margin:0 0 6px;position:relative;font-size:15.5px}
+.roles .eng{display:flex;flex-wrap:wrap;gap:2px 12px;align-items:baseline;margin:22px 0 0;padding-top:14px;border-top:1px solid var(--hair)}
+.roles .eng h4{margin:0;font-family:Newsreader,Georgia,serif;font-size:21px;font-weight:300;line-height:1.25;letter-spacing:-.005em}
+.roles .eng h4 .role{font-family:"Instrument Sans",system-ui,sans-serif;font-size:14.5px;font-weight:500;color:var(--ink);letter-spacing:0}
+.roles .eng h4 .role::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--dot);margin:0 8px 0 10px;transform:translateY(-2px)}
+.roles .eng span{font-size:14.5px;color:var(--soft)}
+.roles .eng+.pts{margin-top:8px}
+.skills{max-width:40em;font-size:15.5px;margin:0}
 .roles .pts li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--dot)}
 .skip{position:absolute;left:12px;top:-60px;z-index:10;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:4px;text-decoration:none}
 .skip:focus{top:12px}
@@ -331,6 +350,10 @@ footer .small{grid-column:1 / -1;border-top:1px solid #3a3835;padding-top:16px;f
 .post blockquote p{margin:0;font-size:inherit;line-height:inherit}
 .inq blockquote p{margin:0}
 .art-head:not(:has(.figs)) + .body{padding-top:8px}
+.byline{margin:6px 0 0;font-size:15.5px;color:var(--soft)}
+.post figure{margin:1.8em 0}
+.post figure.shot figcaption{font-size:14.5px;line-height:1.5;color:var(--soft);margin-top:10px}
+.post hr.brk{border:0;border-top:1px solid var(--hair);margin:2em 0;width:120px}
 .view{display:none}
 .view.on{display:block;animation:fade .35s ease}
 @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
@@ -357,6 +380,28 @@ footer .small{grid-column:1 / -1;border-top:1px solid #3a3835;padding-top:16px;f
 .facts div:last-child{border-bottom:0}
 .nav{gap:2px 16px;font-size:15.5px}
 }
+
+.help{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.help>div{border-top:1px solid var(--rule);padding-top:14px}
+.help h3{font-family:Newsreader,Georgia,serif;font-weight:300;font-style:italic;font-size:clamp(32px,3.4vw,46px);line-height:1.05;letter-spacing:-.02em;margin:0;display:flex;align-items:baseline;gap:10px}
+.help h3::before{content:"";width:.42em;height:.42em;flex:none;background:var(--dot);-webkit-mask:var(--ast) center/contain no-repeat;mask:var(--ast) center/contain no-repeat;transition:transform .5s ease}
+.help>div:hover h3::before{transform:rotate(60deg)}
+@media (prefers-reduced-motion:reduce){.help h3::before{transition:none}}
+.help .k{font-size:14px;color:var(--soft);margin:4px 0 12px}
+.help p{margin:0 0 12px;font-size:15.5px}
+.help .proof{border-left:2px solid var(--dot);padding-left:12px;font-size:15px;margin-top:24px}
+.help-sum{font-family:Newsreader,Georgia,serif;font-weight:300;font-size:clamp(20px,2vw,26px);line-height:1.3;margin:clamp(24px,3vw,36px) 0 0;max-width:34em}
+@media (max-width:800px){.help{grid-template-columns:minmax(0,1fr)}}
+.work .tt{display:flex;flex-direction:column;gap:6px}
+.work .dec{font-size:15px;color:var(--soft);line-height:1.4}
+.decide .decision{font-family:Newsreader,Georgia,serif;font-weight:300;font-size:clamp(21px,2vw,26px);line-height:1.3;margin:0 0 18px}
+.decide .decision em{font-style:italic}
+.dmr{margin:0;display:grid;gap:14px}
+.dmr div{border-top:1px solid var(--hair);padding-top:10px}
+.dmr dt{font-size:13.5px;color:var(--soft);margin-bottom:4px}
+.dmr dd{margin:0}
+.draftpill{display:inline-block;font-size:12px;letter-spacing:.02em;background:var(--pink);color:var(--ink);border-radius:999px;padding:3px 10px;margin-bottom:10px}
+.lab .draftpill{margin:0}
 </style>
 </head>
 <body>
@@ -380,7 +425,7 @@ footer .small{grid-column:1 / -1;border-top:1px solid #3a3835;padding-top:16px;f
 <!-- HOME -->
 <div class="view" data-view="home">
   <div class="wrap hero">
-    <h1>I’m Tyler, a <strong>strategy, product, and service design lead</strong> in Brooklyn. I help teams untangle <strong>messy problems</strong>, decide <strong>what to build</strong>, and see it through to <strong></strong>delivery</strong>.<a class="fn" href="#testimonials" aria-label="Read what people say about working with me"><span class="ast" aria-hidden="true"></span></a></h1>  </div>
+    <h1>Tyler leads <strong>strategy, service design, and product</strong> from Brooklyn, NY.<a class="fn" href="#testimonials" aria-label="Read what people say about working with Tyler"><span class="ast" aria-hidden="true"></span></a></h1>  </div>
 
   <div class="wrap sec">
     <div class="lab"><h2 class="lab-h">Past work</h2><a href="#work">All past work</a></div>
@@ -389,8 +434,7 @@ footer .small{grid-column:1 / -1;border-top:1px solid #3a3835;padding-top:16px;f
 
   <div class="band">
     <div class="wrap">
-      <div class="lab"><h2 class="lab-h">What it’s like to work with me</h2><a href="#testimonials">All testimonials</a></div>
-      <div class="quotes" id="homeQuotes"></div>
+            <div class="quotes" id="homeQuotes"></div>
     </div>
   </div>
 
@@ -399,9 +443,15 @@ footer .small{grid-column:1 / -1;border-top:1px solid #3a3835;padding-top:16px;f
     <ul class="posts" id="homePosts"></ul>
   </div>
 
+  <div class="band">
+    <div class="wrap">
+      <div class="quotes" id="homeQuote2"></div>
+    </div>
+  </div>
+
   <div class="wrap sec contact">
     <div class="lab"><h2 class="lab-h">Get in touch</h2></div>
-    <h2>I’d love to hear about your team, the services you’re working on and the outcomes you’re building towards.</h2>
+    <h2>I’d love to hear about your team, the problems you’re working on and the outcomes you’re building toward.</h2>
     <p class="reach">Email me at <a href="mailto:tylergindraux@gmail.com">tylergindraux@gmail.com</a> or find me on <a href="https://www.linkedin.com/in/tylergindraux/">LinkedIn</a>.</p>
   </div>
 </div>
@@ -410,7 +460,7 @@ footer .small{grid-column:1 / -1;border-top:1px solid #3a3835;padding-top:16px;f
 <div class="view" data-view="work">
   <div class="wrap art-head">
     <h1>Work</h1>
-    <p class="dek">Research and service design from discovery through implementation.</p>
+    <p class="dek">Strategy, service design, and product experience, from framing the problem to deciding what to build and seeing it through to delivery.</p>
   </div>
   <div class="wrap">
     <div class="lab"><h2 class="lab-h">Projects</h2><span class="note">Newest first</span></div>
@@ -438,6 +488,16 @@ footer .small{grid-column:1 / -1;border-top:1px solid #3a3835;padding-top:16px;f
   </div>
 
   <div class="wrap body">
+    <section class="decide">
+      <h2>The decision</h2>
+      <div class="txt">
+        <p class="decision">VA stakeholders voted to remove up to 20 fields from the Ask VA form. The simpler form launched on VA.gov in 2025.</p>
+        <dl class="dmr">
+          <div><dt>My role vs. the team’s</dt><dd>I set the research questions, chose the methods, ran usability testing and staff workshops, and built the case for each change. A data scientist on my team tested our findings at scale, and I worked with backend engineers to map which fields fed which staff systems. The VA product owner and I presented to 50+ stakeholders, who voted on the changes.</dd></div>
+          <div><dt>Trade-offs</dt><dd>Removing fields meant some business lines would lose data they were used to getting, and every one of them had a vote. Instead of debating each field on opinion, we tied it to whether staff needed it to reply and how often it told VA something new.</dd></div>
+        </dl>
+      </div>
+    </section>
     <section>
       <h2>The problem</h2>
       <div class="txt">
@@ -598,7 +658,7 @@ footer .small{grid-column:1 / -1;border-top:1px solid #3a3835;padding-top:16px;f
     <p class="dek">Small businesses in Maryland deal with each state agency separately, with different sign-ins, websites, tasks and requirements. I’m leading the work to map that landscape and recommend how to simplify it.</p>
     <dl class="facts">
       <div><dt>Client</dt><dd>Maryland Economic Development Corporation (MEDCO)</dd></div>
-      <div><dt>My role</dt><dd>Lead service designer, leading a small team and the client relationship</dd></div>
+      <div><dt>My role</dt><dd>Project lead, leading a small team and the client relationship</dd></div>
       <div><dt>Dates</dt><dd>2026 to present</dd></div>
       <div><dt>Methods</dt><dd>AI-assisted desk research, interviews, agency workshops, service blueprinting</dd></div>
     </dl>
@@ -610,6 +670,16 @@ footer .small{grid-column:1 / -1;border-top:1px solid #3a3835;padding-top:16px;f
   </div>
 
   <div class="wrap body">
+    <section class="decide">
+      <h2>The decision</h2>
+      <div class="txt">
+        <p class="decision"><em>Recommended:</em> 26 changes across agencies. <em>Now underway:</em> three pilot concepts moving toward beta, starting with a tax registration that prefills information the State already has.</p>
+        <dl class="dmr">
+          <div><dt>My role vs. the team’s</dt><dd>I lead a small team and the client relationship with MEDCO. I led discovery with small business owners and nearly 30 government stakeholders, ran the agency workshops, and built AI-assisted prototypes. I now lead the team moving the pilots toward beta.</dd></div>
+          <div><dt>Trade-offs</dt><dd>Our interim report recommended one website as the single source of truth. Agencies pushed back, so the final recommendation keeps each agency responsible for accurate information at the source, with other sites and AI tools pulling from it. We scoped the first pilot to six months so agencies could test a real change without committing to a large modernization.</dd></div>
+        </dl>
+      </div>
+    </section>
     <section>
       <h2>The problem</h2>
       <div class="txt">
@@ -722,13 +792,14 @@ footer .small{grid-column:1 / -1;border-top:1px solid #3a3835;padding-top:16px;f
         <p>Agencies told us many of these problems aren’t new, and they feared nothing would change. So alongside our recommendations, we’re designing a pilot focused on the seams between agencies.</p>
         <div class="figs tight three">
           <div><b>26</b><span>recommendations, each with a first step and a long-term plan</span></div>
-          <div><b>12</b><span>month pilot on one journey, to test state capacity, staffing and improvements</span></div>
+          <div><b>6</b><span>month pilot on one journey, to test state capacity, staffing and improvements</span></div>
           <div><b>5</b><span>fixes prioritized in the pilot, at high-impact moments that cross agency boundaries</span></div>
         </div>
         <div class="journey" role="list" aria-label="The pilot journey">
           <span role="listitem">Forming an LLC</span><span class="arr" aria-hidden="true">→</span><span role="listitem">Registering for taxes</span><span class="arr" aria-hidden="true">→</span><span role="listitem">Hiring a first employee</span>
         </div>
         <p class="src">“I’ve started my business and hired my first employee. Am I set up correctly?”</p>
+        <p>I wrote more about how we scoped the pilot, and why it starts with prefilling information the State already has, in <a href="#pilots-show-government-that-change-is-possible">Pilots show government that change is possible</a>.</p>
       </div>
     </section>
 
@@ -776,6 +847,16 @@ footer .small{grid-column:1 / -1;border-top:1px solid #3a3835;padding-top:16px;f
   </div>
 
   <div class="wrap body">
+    <section class="decide">
+      <h2>The decision</h2>
+      <div class="txt">
+        <p class="decision">RNID leadership approved a product direction built on peer connection and shared experience, instead of expert advice and how-to guides.</p>
+        <dl class="dmr">
+          <div><dt>My role vs. the team’s</dt><dd>I ran the assumptions session with stakeholders, planned and led interviews and concept testing with 10 participants, and created the four concepts with a product designer. I turned the findings into a service blueprint and a platform evaluation framework.</dd></div>
+          <div><dt>Trade-offs</dt><dd>Leadership already had ideas, so open-ended discovery would have been slow and easy to set aside. Testing concepts traded breadth for speed: it gave stakeholders something concrete to react to, and a direction within three months.</dd></div>
+        </dl>
+      </div>
+    </section>
     <section>
       <h2>The problem</h2>
       <div class="txt">
@@ -898,7 +979,7 @@ footer .small{grid-column:1 / -1;border-top:1px solid #3a3835;padding-top:16px;f
 <div class="view" data-view="writing">
   <div class="wrap art-head">
     <h1>Writing</h1>
-    <p class="dek">I write about service design, user research, accessibility and participatory practice.</p>
+    <p class="dek">I write about how research shapes strategy and product decisions, when AI is the right fit, and how to design public services with the people who use them.</p>
   </div>
   <div class="wrap" id="allPosts"></div>
 </div>
@@ -1363,6 +1444,16 @@ footer .small{grid-column:1 / -1;border-top:1px solid #3a3835;padding-top:16px;f
     </dl>
   </div>
   <div class="wrap body">
+    <section class="decide">
+      <h2>The decision</h2>
+      <div class="txt">
+        <p class="decision"><em>Recommended:</em> support Veterans to switch in person, and lead with the easiest secure options. The research fed into VA’s roadmap for migration, and I became Design Lead on the team.</p>
+        <dl class="dmr">
+          <div><dt>My role vs. the team’s</dt><dd>I planned the research with subject matter experts across VA, interviewed 37 Veterans at a VA medical center in Tampa, and presented findings and a future-state service blueprint to stakeholders at VA headquarters. As Design Lead, I then led design, content and research.</dd></div>
+          <div><dt>Trade-offs</dt><dd>Security standards pushed toward the strongest sign-in methods, but Veterans chose based on ease of use. Experts warned that a mandatory, unsupported switch would leave Veterans behind, so we recommended pathways that meet the standards and give Veterans help to set them up.</dd></div>
+        </dl>
+      </div>
+    </section>
     <section>
       <h2>Context</h2>
       <div class="txt">
@@ -1571,31 +1662,112 @@ footer .small{grid-column:1 / -1;border-top:1px solid #3a3835;padding-top:16px;f
   </div>
 </div>
 
+<!-- POST: pilots-show-government-that-change-is-possible -->
+<div class="view" data-view="pilots-show-government-that-change-is-possible" data-title="Pilots show government that change is possible">
+  <div class="wrap art-head">
+    <a class="back" href="#writing"><span aria-hidden="true">← </span>All writing</a>
+    <h1>Pilots show government that change is possible</h1>
+    <p class="dek"><time datetime="2026-12-15">December 15, 2026</time></p>
+    <p class="byline">Co-written with <a href="https://bluetiger.digital/author/katrina/">Katrina Ranjo</a> for <a href="https://bluetiger.digital/">Blue Tiger</a></p>
+  </div>
+  <div class="wrap">
+    <article class="post">
+      <p>Making large-scale changes in government is hard. Government is complex, and coordinating across departments and agencies is challenging. Legacy systems are often fragile, old, and poorly documented. Sometimes, even the people who use them don’t know what will happen if something is updated. This is particularly risky when we’re talking about the systems and processes behind public services people rely on.</p>
+      <p>But, not changing has a cost too. Critical services become harder to access and trust in government erodes. Meanwhile, technology standards change, tools improve, circumstances evolve, populations grow, and generations of agency staff come and go. As technology advances, many agencies struggle to maintain the status quo, much less make bigger improvements.</p>
+      <p>When teams like ours come in to work on projects that require large-scale change, we often encounter resistance. Agency staff have watched decades of similar efforts fail. They don’t resist change because they don’t want it. They resist because they aren’t sure it’s possible. They know how tangled the systems are, how vendor contracts can make small changes difficult, and how little capacity their teams have to take on risk.</p>
+      <p>This year, we worked with the Maryland Economic Development Corporation (MEDCO) to map how small businesses file with the State of Maryland, and recommend how to <a href="#maryland">simplify the process</a>. Experienced agency staff brought valuable context, along with real doubts about whether change was possible.</p>
+      <p>Through research with businesses and agencies, we identified opportunities to improve the experience without requiring everything to change at once. We then designed a set of focused pilots that turn those opportunities into tangible, achievable plans. By starting small, demonstrating value, and bringing people together around a shared goal, pilots show that change is possible while providing learnings as you scale.</p>
+      <h2>Find what needs to change</h2>
+      <p>Start by understanding what’s making the experience difficult for people and what would make it better.</p>
+      <p>In Maryland, one of the things our research found, for example, was that businesses entered the same information, such as their business address, in several forms across multiple state agencies. This means businesses spend unnecessary time re-sharing information the State already has.</p>
+      <p>Ideally, every form at every agency would be prefilled with what the State already knows about a business, so businesses only need to review and update what’s changed. This became our target. Next, we needed to understand what would make this difficult for Maryland.</p>
+      <h2>Identify the obstacles</h2>
+      <p>Research with agencies helps uncover the technical, organizational, and policy constraints that shape what’s possible. In Maryland, we met with agency teams to understand obstacles like:</p>
+      <ul>
+        <li><strong>Technology:</strong> Each agency had its own systems, few were connected, and they didn’t structure data or use terms the same way.</li>
+        <li><strong>Contracts:</strong> Many systems were managed by outside vendors, under agreements that made anything beyond routine updates costly.</li>
+        <li><strong>Capacity and risk:</strong> Teams worried about security, their ability to coordinate, their bandwidth to take on the work, and the risk of interrupting service.</li>
+        <li><strong>Policy:</strong> Agencies told us they treat filings as a business’s attestation that its information is accurate, and worried prefilling information for them makes the State accountable.</li>
+      </ul>
+      <p>Agencies understood the value of re-using information. They knew how much easier it would make things for businesses, and how it could improve their own data matching. But they also knew how difficult it would be to overcome longstanding challenges.</p>
+      <p>Understanding these obstacles helped us see where we could start, and what we would need to tackle later. We didn’t need to solve everything before making progress.</p>
+      <h2>What a pilot needs to do</h2>
+      <p>A pilot gives agencies a way to test a meaningful change without committing to a large-scale modernization effort. A good pilot tests:</p>
+      <ul>
+        <li><strong>Value:</strong> Does the change make things better for the people using and running the service?</li>
+        <li><strong>Feasibility:</strong> Can the agency build, run, and maintain it without interrupting service or incurring significant expenditure?</li>
+        <li><strong>Scalability:</strong> Does the pilot generate the evidence and lessons needed to expand the change and tackle more complex challenges?</li>
+      </ul>
+      <p>Even as you narrow scope to something achievable, you need to be able to answer these questions.</p>
+      <p>In Maryland, we needed a pilot that would make filing easier for businesses while giving agencies cleaner, more consistent data. It had to demonstrate that one agency could safely use another agency’s data without interrupting existing services. And it needed measurable results to help agencies decide whether and how to expand the approach.</p>
+      <h2>A starting point that shows results</h2>
+      <p>The goal is to find a manageable piece of the problem that delivers value now and creates a path toward addressing harder problems later.</p>
+      <p>In Maryland, the obstacles came down to a few hard questions.</p>
+      <ul>
+        <li><em>How do you connect systems that weren’t built to talk to each other?</em></li>
+        <li><em>How do you share data safely without a lengthy security review?</em></li>
+        <li><em>How do you get agencies to coordinate when they don’t have established ways of working together?</em></li>
+        <li><em>How do you ensure businesses are submitting accurate information?</em></li>
+      </ul>
+      <p>Rather than trying to solve all these challenges at once, we looked for a way to test the underlying idea, while setting some obstacles aside.</p>
+      <p>We started with public State data that includes details that another agency’s system also collects, like business name and address. Because the data was public, it didn’t need new security approval or data sharing agreements. It also didn’t require close coordination between the two agencies.</p>
+      <figure class="shot"><img src="images/pilots-sdat-business-record.jpg" alt="Screenshot of a Maryland Business Express business record for Blue Tiger, LLC. Under General Information, it lists the department ID, business name, principal office address in Timonium, resident agent, active status, good standing, business type and date of formation." width="1024" height="434" loading="lazy"><figcaption>The Maryland Department of Assessments and Taxation (SDAT) has public business records that include information about a business, like, their name, address, and business type.</figcaption></figure>
+      <p>This gave us a way to demonstrate that one agency could use information from another to make the experience better for businesses, without first connecting their systems or establishing entirely new ways of sharing data.</p>
+      <p>For businesses, the change is simple. Instead of re-entering everything, they review details that are already filled in, and confirm them before they submit. And because businesses still review and confirm every detail, the form still works as an attestation: the business, not the State, vouches that the information is accurate.</p>
+      <figure class="shot"><img src="images/pilots-prefill-prototype.jpg" alt="Screenshot of step 3 of 5 in a Combined Registration Application, titled “Check your business details.” A notice says some information has been prefilled from the business’s public record with SDAT and asks the user to check that it’s right. Below it, a “Your business” summary lists legal name, trade name, SDAT ID, business type, date formed, state formed and standing for a sample company, Patapsco Data Works LLC." width="1024" height="463" loading="lazy"><figcaption>When scoping the pilots, we built a <a href="https://md-prefill-prototype.pages.dev/">prototype</a> showing how a business could review and confirm information from its public SDAT record, rather than having to enter the same information again for the Comptroller’s Office.</figcaption></figure>
+      <p>We narrowed the scope to something agencies could test in six months that would make a noticeable difference to businesses. The pilot would also help us determine whether the approach was worth expanding to more agencies, systems, and forms. And the results would give agencies evidence to inform future vendor contract negotiations.</p>
+      <p>Just as importantly, the pilot gives agencies a shared problem to work on. Instead of trying to coordinate around a broad modernization effort, they can work together toward a specific outcome. They learn how to use each other’s data, understand one another’s systems, and build confidence in working together. Those relationships are just as important as the technical lessons. They’ll make it easier to tackle larger challenges over time.</p>
+      <p>The pilot is a first step. If it works, the State can build on it in stages:</p>
+      <ul>
+        <li><strong>More fields:</strong> Expand beyond name and address to other public details the State already holds.</li>
+        <li><strong>More forms and agencies:</strong> Connect more forms to the same source, using what the pilot taught us about matching data across systems.</li>
+        <li><strong>Non-public data:</strong> Once security reviews and data sharing agreements are in place, prefill details that aren’t public.</li>
+      </ul>
+      <hr class="brk">
+      <p>Agencies didn’t need us to convince them that reusing data was a good idea. They needed to believe it was possible.</p>
+      <p>Research with users helps uncover where to start, while conversations with agencies help you understand what you’re up against. Pilots turn those opportunities into something agencies can test, learn from, and build on. You don’t have to solve every obstacle before making progress. You need to find a change worth making, show that it can work, and use that progress to make the next change possible.</p>
+      <h2>Thanks</h2>
+      <p>This was originally published on <a href="https://bluetiger.digital/pilots-show-government-that-change-is-possible/">Blue Tiger’s blog</a>.</p>
+    </article>
+  </div>
+</div>
+
 <!-- ABOUT -->
 <div class="view" data-view="about">
   <div class="wrap art-head">
     <h1>About</h1>
+    <p class="dek">I work across strategy, service design and product, helping teams find the problems worth solving, shape services that work, and deliver outcomes.</p>
+  </div>
+  <div class="wrap" id="helpBlock">
+    <h2 class="sr-only">How I help teams</h2>
+    <div class="help">
+      <div><h3>Strategy</h3><p class="k">Finding the problems worth solving</p><p>I help organizations work out which problems matter most, and get people aligned on where to start.</p><p class="proof">In Maryland, I found that businesses were re-entering the same information for multiple agencies, and <a href="#pilots-show-government-that-change-is-possible">shaped a pilot</a> to show the State how it could reuse data it already holds.</p></div>
+      <div><h3>Service design</h3><p class="k">Making the service work end-to-end</p><p>I map how people, processes, policy and technology fit together, so a service works for the people using it and the staff running it.</p><p class="proof">At VA, I used research and data to <a href="#ask-va">cut 20 questions from Ask VA</a>, the form Veterans use to get help. In Maryland, my team <a href="#maryland">mapped how small businesses move between state agencies</a>.</p></div>
+      <div><h3>Product</h3><p class="k">Turning direction into shipped outcomes</p><p>From defining an MVP to prioritizing the engineering and design backlog, I lead teams to deliver work that’s measured by outcomes.</p><p class="proof">At VA, I was product manager for a generative AI tool that connects to legacy systems to help clinicians prepare for patient appointments. I led it from concept to a working build.</p></div>
+    </div>
   </div>
   <div class="wrap">
+    <figure class="ab-callout">
+      <blockquote>“A truly great leader who made sure we never lost sight of the user or the big picture.”</blockquote>
+      <figcaption><span class="ast" aria-hidden="true"></span><b>Hemesh Patel</b> <span>Senior Engineer</span></figcaption>
+    </figure>
+  </div>
+  <div class="wrap sec">
     <div class="ab-main">
       <div class="ab-body">
-        <p>I’ve been at <a href="https://bluetiger.digital">Blue Tiger</a> for the last few years, where I work with government agencies like the U.S. Department of Veterans Affairs and the State of Maryland to make public services easier to use. Alongside client work, I manage a small team of designers and researchers.</p>
-        <p>My strength is seeing the bigger picture: how services connect, how user needs should drive decisions, and how to bring teams together to solve complex problems. I ground my practice in participatory design and trauma-informed care. And I’m really proud of <a href="#testimonials">how other people describe working with me</a>.</p>
-        <p>I used to live and work in the UK. Nowadays, I’m happiest spending time with my little family in Brooklyn, NY.</p>
+        <p>At <a href="https://bluetiger.digital">Blue Tiger</a>, a consultancy that partners with government, I lead engagements with agencies like the U.S. Department of Veterans Affairs and the State of Maryland. My work includes developing a generative AI tool for clinicians, <a href="#ask-va">improving online services for Veterans</a>, and <a href="#maryland">simplifying how small businesses navigate state government</a>.</p>
+        <p>My strength is connecting user needs, organizational goals, and technical realities. I bring structure to ambiguous problems, help multidisciplinary teams align, and translate research into product direction. I’m proud of <a href="#testimonials">how other people describe working with me</a>.</p>
+        <p>I used to live in London, where I received my Masters from Central Saint Martins and lived on a boat. Nowadays, I’m happiest spending time with my little family in Brooklyn, NY.</p>
       </div>
       <figure class="ab-photo">
         <img src="about-photo.jpg" alt="Tyler smiling in a snowy Brooklyn park, wearing a long coat, scarf and knit hat" width="720" height="720">
         <svg class="ab-ring" viewBox="0 0 100 100" aria-hidden="true"><path d="M52 2.6c25.4.6 45.2 20.4 44.6 47.8-.6 26.2-21.4 46.6-47.6 46-26.8-.6-46.4-21.6-45.8-48C3.8 22.6 24.8 3.4 49.6 4.2c3 .1 6.2.5 9.2 1.2"/></svg>
       </figure>
     </div>
-    <figure class="ab-callout">
-      <blockquote>“Even in stressful situations, she gets it done with a smile.”</blockquote>
-      <figcaption><span class="ast" aria-hidden="true"></span><b>Megan Anderson</b> <span>Senior Design Researcher</span></figcaption>
-    </figure>
   </div>
   <div class="wrap sec contact">
     <h2>I’d love to connect.</h2>
-    <p class="reach">Email me at <a href="mailto:tylergindraux@gmail.com">tylergindraux@gmail.com</a> or find me on <a href="https://www.linkedin.com/in/tylergindraux/">LinkedIn</a>.</p>
+    <p class="reach">Email me at <a href="mailto:tylergindraux@gmail.com">tylergindraux@gmail.com</a> or find me on <a href="https://www.linkedin.com/in/tylergindraux/">LinkedIn</a>. You can also read my <a href="#resume">resume</a>.</p>
   </div>
 </div>
 
@@ -1611,6 +1783,8 @@ footer .small{grid-column:1 / -1;border-top:1px solid #3a3835;padding-top:16px;f
     <ul class="roles" id="roles"></ul>
     <div class="lab" style="margin-top:clamp(40px,6vw,72px);border-top:0;padding-top:0"><h2 class="lab-h">Education</h2></div>
     <ul class="roles" id="edu"></ul>
+    <div class="lab" style="margin-top:clamp(40px,6vw,72px);border-top:0;padding-top:0"><h2 class="lab-h">Skills</h2></div>
+    <p class="skills">Product management, product strategy, product discovery, backlog management, roadmapping, prioritization, requirements analysis, Agile delivery, cross-functional leadership, AI-assisted prototyping, service design, UX research, accessibility</p>
   </div>
 </div>
 
@@ -1629,7 +1803,7 @@ footer .small{grid-column:1 / -1;border-top:1px solid #3a3835;padding-top:16px;f
 
 <footer>
   <div class="wrap grid">
-    <div class="c6"><div class="big">Tyler Gindraux<br>Service designer</div></div>
+    <div class="c6"><div class="big">Tyler Gindraux<span class="tag">Strategy, service design,<br>and product</span></div></div>
     <nav class="c3" aria-label="Footer"><ul><li><a href="#work">Work</a></li><li><a href="#writing">Writing</a></li><li><a href="#about">About</a></li><li><a href="#resume">Resume</a></li></ul></nav>
     <div class="c3"><ul><li><a href="mailto:tylergindraux@gmail.com">tylergindraux@gmail.com</a></li><li><a href="https://www.linkedin.com/in/tylergindraux/">LinkedIn</a></li></ul></div>
     <div class="small"><span>© 2026 Tyler Gindraux</span></div>
@@ -1642,15 +1816,16 @@ footer .small{grid-column:1 / -1;border-top:1px solid #3a3835;padding-top:16px;f
 {
 const live = "https://tylergindraux.com";
 const projects = [
-  {id:"maryland", org:"Maryland Economic Development Corporation", t:"Making it easier to do business with the State of Maryland", y:"2026–present", home:true},
-  {id:"ask-va", org:"U.S. Department of Veterans Affairs", t:"Helping Veterans get the answers they need", y:"2023–2025", home:true},
-  {id:"veteran-signin", org:"U.S. Department of Veterans Affairs", t:"Learning how to support Veterans with sign-in", y:"2023–2024", home:true},
-  {id:"online-community", org:"Royal National Institute for Deaf People", t:"Deciding the purpose of an online community", y:"2022", home:true},
+  {id:"maryland", org:"Maryland Economic Development Corporation", t:"Making it easier to do business with the State of Maryland", y:"2026–present", home:true, d:"26 recommendations and three pilot concepts, now moving toward beta."},
+  {id:"ask-va", org:"U.S. Department of Veterans Affairs", t:"Helping Veterans get the answers they need", y:"2023–2025", home:true, d:"A simpler form launched on VA.gov in 2025 with 20 fewer questions."},
+  {id:"veteran-signin", org:"U.S. Department of Veterans Affairs", t:"Learning how to support Veterans with sign-in", y:"2023–2024", home:true, d:"Research with 37 Veterans showed support matters more than security worries."},
+  {id:"online-community", org:"Royal National Institute for Deaf People", t:"Deciding the purpose of an online community", y:"2022", home:true, d:"Leadership chose peer connection over expert advice."},
   {id:"insights-library", org:"Royal National Institute for Deaf People", t:"Creating a research library to share insights across an organization", y:"2021–2022", home:false},
   {id:"help-tool", org:"Royal National Institute for Deaf People", t:"Testing an online tool that helps people find the right help", y:"2021", home:false},
   {id:"harm-reduction", org:"With You", t:"Discovering the needs of people who inject drugs during Covid-19", y:"2020–2021", home:false}
 ];
 const posts = [
+  ["Pilots show government that change is possible","2026-12-15","pilots-show-government-that-change-is-possible"],
   ["The pressure to use AI for everything, everywhere, all at once","2025-09-24","pressure-to-use-ai-for-everything"],
   ["Good research reveals a strategy","2025-06-11","good-research-reveals-a-strategy",true],
   ["Comparing services to inform a product vision","2025-04-11","comparing-services-to-inform-a-product-vision"],
@@ -1667,20 +1842,20 @@ const posts = [
 ];
 const quotes = [
   ["Do everything in your power to keep her around.", "Megan Siddle", "Program Manager", 1],
-  ["The glue that connected design, engineering, and leadership on our team.", "Thomas Michaud", "Senior User Experience Designer", 1],
-  ["One of the most strategically minded researchers and service designers I’ve worked with.", "Charlye Tran", "Senior Product Strategist", 1],
-  ["Tyler’s research skills are some of the most honed and effective I’ve come across.", "Jesse James", "Staff Engineer", 1],
+  ["The glue that connected design, engineering, and leadership on our team.", "Thomas Michaud", "Senior UX Designer", 1],
+  ["One of the most strategically minded researchers and service designers I’ve worked with.", "Charlye Tran", "Senior Product Strategist"],
+  ["Tyler’s research skills are some of the most honed and effective I’ve come across.", "Jesse James", "Staff Engineer"],
   ["She brought so much to the table.", "Dev Govindji", "Front-End Engineer"],
   ["One of the most thoughtful and skilled collaborators I’ve worked with.", "Khoa Nguyen", "Senior Full-Stack Engineer"],
   ["A tremendous design partner.", "Ariel Martinez", "Product Manager"],
   ["You really helped me believe this was going to be a success.", "Federal government partner", ""],
   ["Tyler exemplifies the idea of ‘hitting the ground running’.", "Mike Prusaitis", "Associate Director of Program Management"],
-  ["A truly great leader who made sure we never lost sight of the user or the big picture.", "Hemesh Patel", "Senior Front-End Engineer"],
-  ["A great force behind our team’s learnings, successes, and visions.", "Sofia Kirkman", "User Experience Designer"],
+  ["A truly great leader who made sure we never lost sight of the user or the big picture.", "Hemesh Patel", "Senior Engineer"],
+  ["A great force behind our team’s learnings, successes, and visions.", "Sofia Kirkman", "UX Designer"],
   ["Unique set of leadership and hands-on user research and design skills.", "Sarah Norman", "Delivery Manager"],
   ["Even in stressful situations, she gets it done with a smile.", "Megan Anderson", "Senior Design Researcher"],
   ["Makes you feel comfortable and confident when working together.", "Fay Ryan", "Content Design Lead"],
-  ["Tyler went out of her way to set me up for success.", "Clayton Zook", "User Experience Researcher"],
+  ["Tyler went out of her way to set me up for success.", "Clayton Zook", "UX Researcher"],
   ["Tyler is a best in class user researcher.", "Frankie Garforth", "Strategist"],
   ["Enabled the key messages to resonate with the right people.", "Steph Keenan", "Product Owner"],
   ["Kind, thoughtful, empathetic and insightful.", "Jess Newell", "Service Designer"],
@@ -1697,70 +1872,83 @@ const quotes = [
   ["I’ve never worked with such an amazing designer.", "Partner on a federal government project", ""],
   ["She is wise, patient and gentle in her approach.", "Partner on a federal government project", ""],
   ["Her ability to navigate such hard conversations is unrivaled.", "Partner on a federal government project", ""],
-  ["Bringing Tyler on to Ask VA was probably one of the best decisions we’ve ever made.", "Partner on a federal government project", ""]
+  ["Bringing Tyler on to Ask VA was probably one of the best decisions we’ve ever made.", "Partner on a federal government project", ""],
+  ["An amazing talent for creating order from chaos.", "Joseph Hall", "Lead Engineer", 1],
+  ["She synthesized multiple rounds of user research and other sources to connect design decisions to our product vision.", "Becky Phung", "Product Owner, VA", 1]
 ];
 const roles = [
-  {when:"October 2022 – present", title:"Staff Researcher and Service Designer", org:"Blue Tiger", link:"Blue Tiger", url:"https://bluetiger.digital",
-   ladder:[["Staff Researcher and Service Designer","June 2026 – present"],["Senior Researcher and Service Designer","October 2022 – June 2026"]],
-   desc:"Blue Tiger partners with government to improve services and solve problems that matter. I lead strategic research and design on various programs at the U.S. Department of Veterans Affairs.",
-   pts:["Leading service design activities, including journey mapping, prototyping, usability testing, in-depth interviews and workshops with over 120 Veterans and 50 staff at VA.",
-        "Prototyping and diagramming in Figma and Mural to address key research insights and make recommendations that shape critical product decisions and roadmaps at VA.",
-        "Redesigning key service touchpoints, leading to measurable improvements. For example, on Ask VA: reduced submission time by removing unnecessary steps, increased accessibility compliance and increased customer satisfaction.",
-        "Regularly facilitating collaboration between partners across 18 departments at VA to gather requirements, drive consensus and encourage critical decision making.",
-        "Building strong client relationships and regularly presenting design and research to senior leadership at VA, including in person in DC.",
-        "Managing a team of designers and researchers through regular 1:1s, mentorship and coordination with contracting leads."]},
+  {when:"October 2022 – present", title:"Staff Researcher and Designer", org:"Blue Tiger", link:"Blue Tiger", url:"https://bluetiger.digital",
+   ladder:[["Staff Researcher and Designer","June 2026 – present"],["Senior Researcher and Designer","October 2022 – May 2026"]],
+   desc:"Blue Tiger is a digital services consulting firm that partners with government to improve services and solve problems that matter. I lead product, research and design on client engagements at the U.S. Department of Veterans Affairs (VA) and the State of Maryland.",
+   groups:[
+    {h:"Maryland small business filing · Project lead", y:"2026 – present", pts:[
+      "Lead a multi-agency engagement for MEDCO to simplify how small businesses navigate registration, licensing, tax and employment filings across Maryland state agencies.",
+      "Led discovery with small business owners and nearly 30 government stakeholders, mapping end-to-end business and agency workflows to find friction and opportunities for improvement.",
+      "Translated research into 26 prioritized recommendations, developed AI-assisted prototypes, and facilitated agency workshops to shape three pilot concepts.",
+      "Lead the team moving three pilot concepts toward beta, including a tax registration experience that prefills information the State already has about a business.",
+      "Secured an extension of the original five-month engagement to 12 months based on early progress."]},
+    {h:"AI tool for VA clinicians · Product manager", y:"2025 – 2026", pts:[
+      "Product manager for a generative AI tool for VA clinicians, leading a cross-functional team of engineers, data specialists and designers.",
+      "Owned the product backlog, defined the MVP, made prioritization decisions and led Agile ceremonies.",
+      "Translated clinician needs and complex workflows into product requirements, balancing user needs, technical feasibility and delivery priorities.",
+      "Partnered with engineers on integrating the tool with VA’s enterprise AI platform, including technical documentation and developer and deployment guides."]},
+    {h:"Ask VA · Design and research lead", y:"2023 – 2025", pts:[
+      "Led product and design for Ask VA, a service handling over 500,000 Veteran questions a year, through its migration and launch on VA.gov in 2025.",
+      "Provided product leadership through 5 product manager transitions, shaping priorities with the VA product owner, aligning engineering and design, and leading QA through launch.",
+      "Worked closely with backend engineering to map frontend-to-CRM data flows, document business rules and identify technical constraints, improving the Veteran experience while preserving existing agent workflows and system integrations.",
+      "Developed end-to-end QA test scripts and repeatable testing practices without a dedicated QA role, guiding manual testing and informing automated test development.",
+      "Aligned 18 VA departments and 50+ stakeholders around a shared product vision, simplifying the intake experience and improving comprehension, accessibility and consistency with VA.gov standards.",
+      "Brought engineers into user research and testing, connecting implementation decisions to user needs and the broader service experience."]},
+    {h:"VA sign-in modernization · Design lead", y:"2022 – 2023", pts:[
+      "Led the design team on a contract focused on moving 4 million Veterans to safer sign-in methods. Conducted research with over 37 Veterans and designed accessible prototypes with VA’s design system."]},
+    {h:"Leadership at Blue Tiger", y:"2023 – present", pts:[
+      "Partner with the co-founders on company strategy, market positioning and growth.",
+      "Lead product solutioning for government proposals, shaping approaches to AI-enabled services, operational workflows and emerging government needs.",
+      "Establish repeatable product practices across engagements, including feature intake, product briefs, prioritization workshops, early demos, research repositories, QA and accessibility checklists.",
+      "Use Claude in product workflows to speed up legacy system analysis, build interactive prototypes, maintain product documentation and streamline Agile delivery.",
+      "Manage a team of 4 designers and engineers, supporting their career growth and client delivery."]}
+   ]},
   {when:"February 2021 – July 2022", title:"User Experience (UX) Researcher", org:"Royal National Institute for Deaf People (RNID)", link:"RNID", url:"https://rnid.org.uk",
-   desc:"RNID supports over 18 million people in the UK who are deaf, have hearing loss or tinnitus. As the first user researcher, I embedded research across the organization and its strategies.",
-   pts:["Created and owned a user research roadmap that supported the design and delivery of all products and services at RNID, including an online community for deaf people.",
-        "Facilitated 28 accessible research studies, including in-depth interviews, concept testing, card sorting, tree tests, quantitative surveys and co-design workshops.",
-        "Research findings were adopted as key priorities in RNID’s 2022 Strategic Plan.",
-        "Developed and implemented a strategy to scale our research practice across teams.",
-        "Designed, prototyped and delivered research infrastructure, including a research library to share knowledge across and outside of our organization."]},
+   desc:"RNID supports over 18 million people in the UK who are deaf, have hearing loss or tinnitus.",
+   pts:["First user researcher at the organization. Built its research practice from scratch, establishing a roadmap, recruitment practices, consent processes, research templates and an insights repository.",
+        "Ran 28 mixed-method studies across products and services. Recommendations became cornerstone initiatives in the organization’s strategic plan.",
+        "Prototyped and tested concepts, and guided cross-functional teams through discovery and beta."]},
   {when:"August 2020 – February 2021", title:"User Experience (UX) Researcher", org:"With You", link:"With You", url:"https://www.wearewithyou.org.uk/",
-   desc:"With You provides digital and in-person support with drug, alcohol and mental health issues. I led user research on an early-stage priority focused on digital harm reduction services.",
-   pts:["Collaborated closely with frontline staff and clinical experts to understand With You’s needle and syringe and harm reduction service delivery.",
-        "Planned and led research with people who inject drugs to understand trust in our tools and service offerings, to influence strategic priorities.",
-        "Regularly shared research and made recommendations to senior leadership.",
-        "Tested tools with frontline staff that support a more conversational intake process.",
-        "Recruited digitally excluded research participants from across England and Scotland."]},
-  {when:"September 2019 – June 2020", title:"Service Designer", org:"Design Against Crime Research Lab", link:"Design Against Crime Research Lab", url:"https://www.designagainstcrime.com",
-   desc:"The Design Against Crime Research Lab (DACRL) co-creates crime prevention strategies with government, communities and people previously convicted. I led service design and research to lower theft at self-checkout tills.",
-   pts:["Defined and implemented a strategy focused on improving customer experience, to reduce the frustration that leads to common theft at checkout.",
-        "Facilitated observational research studies at partner supermarkets across the UK.",
-        "Led workshops with our client and staff to understand issues and define solutions.",
-        "Delivered research insights and prototyped 6 concepts to test in supermarkets.",
-        "Managed two designers, as well as client relationships and delivery."]},
-  {when:"August 2019 – January 2020", title:"Design Research Intern", org:"STBY", link:"STBY", url:"https://stby.eu",
-   desc:"STBY connects organisations with the experiences of their customers through research. I did ethnography and design research for commercial clients, including Spotify and Google.",
-   pts:["Co-facilitated a workshop to develop and deliver a strategy to Spotify’s Brand Team.",
-        "Planned and ran a diary study focused on a competitor’s product for Google Atlas.",
-        "Designed and led a 20-person conference workshop focused on safer cities.",
-        "Delivered 5 research reports in varying formats for international clients."]}
+   desc:"With You provides digital and in-person support with drug, alcohol and mental health issues.",
+   pts:["Redesigned processes with frontline staff, improving staff efficiency while maintaining quality of care.",
+        "Led research with people who inject drugs and digitally excluded participants across England and Scotland to inform service redesign priorities."]},
+  {when:"April 2018 – July 2020", title:"Service Designer", org:"Design Against Crime Research Lab and Public Collaboration Lab", link:"Design Against Crime Research Lab", url:"https://www.designagainstcrime.com",
+   desc:"Design Against Crime Research Lab and Public Collaboration Lab, at Central Saint Martins, co-create solutions with government, businesses and communities.",
+   pts:["Designed and tested 6 prototype solutions with major European retail partners. Managed 2 designers, client relationships and delivery.",
+        "Worked with local government stakeholders at Camden Council, bringing regulatory and policy constraints into co-design with 50+ residents and market traders."]}
 ];
 const education = [
-  {when:"2017 – 2019", title:"MA Industrial and Product Design", org:"University of the Arts London"},
-  {when:"2012 – 2016", title:"BS Economics, International Development", org:"Tulane University"}
+  {when:"2017 – 2019", title:"MA Industrial Design", org:"University of the Arts London, Central Saint Martins"},
+  {when:"2012 – 2016", title:"BSc Economics and International Development", org:"Tulane University"}
 ];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const built = projects.map(p=>p.id);
 const href = p => built.includes(p.id) ? "#"+p.id : live + "/projects/" + p.id;
-const workRow = p => `<li><a href="${href(p)}"><span class="org">${esc(p.org)}</span><span class="t${built.includes(p.id)?"":" out"}">${esc(p.t)}</span><span class="y">${esc(p.y)}</span></a></li>`;
+const workRow = p => `<li><a href="${href(p)}"><span class="org">${esc(p.org)}</span><span class="tt"><span class="t${built.includes(p.id)?"":" out"}">${esc(p.t)}</span></span><span class="y">${esc(p.y)}</span></a></li>`;
 const fmt = d => new Date(d+"T12:00:00").toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"});
-const postRow = p => `<li><a href="#${p[2]}"><span class="t">${esc(p[0])}</span><span class="d"><time datetime="${p[1]}">${fmt(p[1])}</time></span></a></li>`;
+const isExt = p => /^https?:/.test(p[2]);
+const postRow = p => `<li><a href="${isExt(p) ? esc(p[2]) : "#"+p[2]}"><span class="t">${esc(p[0])}${typeof p[3]==="string" ? `<span class="via">${esc(p[3])}</span>` : ""}</span><span class="d"><time datetime="${p[1]}">${fmt(p[1])}</time></span></a></li>`;
 const quoteFig = q => `<figure class="q" style="margin:0"><blockquote>“${esc(q[0])}”</blockquote><figcaption><span class="dot" aria-hidden="true"></span>${esc(q[1])}${q[2]?` <span>${esc(q[2])}</span>`:""}</figcaption></figure>`;
 const $ = id => document.getElementById(id);
 
 $("homeWork").innerHTML = projects.filter(p=>p.home).map(workRow).join("");
 $("allWork").innerHTML = projects.map(workRow).join("");
-$("homePosts").innerHTML = posts.slice(0,3).map(postRow).join("");
-const featured = quotes.filter(q=>q[3]);
+const pinned = ["pilots-show-government-that-change-is-possible","good-research-reveals-a-strategy","comparing-services-to-inform-a-product-vision"];
+$("homePosts").innerHTML = pinned.map(s=>posts.find(p=>p[2]===s)).map(postRow).join("");
+const featured = [32].map(i=>quotes[i]);
 $("homeQuotes").innerHTML = featured.map(quoteFig).join("");
+$("homeQuote2").innerHTML = quoteFig(quotes[0]);
 
-const order = [0, 1, 20, 12, 31, 23, 27, 2, 9, 5, 3, 24, 19, 15, 21, 8, 25, 11, 6, 13, 26, 29, 10, 14, 4, 16, 7, 17, 30, 18, 22, 28];
-const feat = {0:"feat feat-a",2:"feat feat-d",21:"feat feat-b",29:"feat feat-c",30:"feat feat-e"};
+const order = [0, 1, 20, 12, 32, 2, 31, 23, 27, 33, 9, 5, 3, 24, 19, 15, 21, 8, 25, 11, 6, 13, 26, 29, 10, 14, 4, 16, 7, 17, 30, 18, 22, 28];
+const feat = {0:"feat feat-a",33:"feat feat-d",21:"feat feat-b",29:"feat feat-c",30:"feat feat-e"};
 $("allQuotes").innerHTML = order.map(i=>{const q=quotes[i];const cls=feat[i]||(q[0].length<56?"short":"");return `<figure class="${cls}"><blockquote>“${esc(q[0])}”</blockquote><figcaption>${feat[i]?'<span class="ast" aria-hidden="true"></span>':""}<b>${esc(q[1])}</b>${q[2]?` <span>${esc(q[2])}</span>`:""}</figcaption></figure>`}).join("");
 const linkFirst = (d,t,u) => { const e=esc(d), et=esc(t), i=e.indexOf(et); return i<0?e:e.slice(0,i)+`<a href="${esc(u)}">${et}</a>`+e.slice(i+et.length); };
-$("roles").innerHTML = roles.map(r=>`<li><div class="when">${esc(r.when)}</div><div class="what">${r.ladder?`<ol class="ladder">${r.ladder.map(l=>`<li><h3>${esc(l[0])}</h3><span>${esc(l[1])}</span></li>`).join("")}</ol>`:`<h3>${esc(r.title)}</h3>`}<p>${linkFirst(r.desc,r.link,r.url)}</p><ul class="pts">${r.pts.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div></li>`).join("");
+$("roles").innerHTML = roles.map(r=>`<li><div class="when">${esc(r.when)}</div><div class="what">${r.ladder?`<ol class="ladder">${r.ladder.map(l=>`<li><h3>${esc(l[0])}</h3><span>${esc(l[1])}</span></li>`).join("")}</ol>`:`<h3>${esc(r.title)}</h3>`}<p>${linkFirst(r.desc,r.link,r.url)}</p>${r.groups?r.groups.map(g=>`<div class="eng"><h4>${(([a,b])=>esc(a)+(b?`<span class="sr-only">, </span><span class="role">${esc(b)}</span>`:""))(g.h.split(" · "))}</h4><span>${esc(g.y)}</span></div><ul class="pts">${g.pts.map(p=>`<li>${esc(p)}</li>`).join("")}</ul>`).join(""):`<ul class="pts">${r.pts.map(p=>`<li>${esc(p)}</li>`).join("")}</ul>`}</div></li>`).join("");
 $("edu").innerHTML = education.map(e=>`<li><div class="when">${esc(e.when)}</div><div class="what"><h3>${esc(e.title)}</h3><div class="org">${esc(e.org)}</div></div></li>`).join("");
 
 let byYear = {};
@@ -1769,9 +1957,9 @@ $("allPosts").innerHTML = Object.keys(byYear).sort().reverse().map(y => `<h2 cla
 
 const views = [...document.querySelectorAll(".view")];
 const viewNames = new Set(views.map(v=>v.dataset.view));
-const postSlugs = new Set(posts.map(p=>p[2]));
+const postSlugs = new Set(posts.filter(p=>!isExt(p)).map(p=>p[2]));
 const sectionOf = n => projects.some(p=>p.id===n) ? "work" : postSlugs.has(n) ? "writing" : n==="testimonials" ? "about" : n;
-const titleOf = v => { const h=v.querySelector("h1"); return v.dataset.view==="home" ? "Tyler Gindraux, service designer" : (v.dataset.title || (h ? h.textContent.trim() : "")) + " – Tyler Gindraux"; };
+const titleOf = v => { const h=v.querySelector("h1"); return v.dataset.view==="home" ? "Tyler Gindraux – Strategy, service design, and product" : (v.dataset.title || (h ? h.textContent.trim() : "")) + " – Tyler Gindraux"; };
 const live$ = document.getElementById("route-status");
 let first = true;
 function route(){
