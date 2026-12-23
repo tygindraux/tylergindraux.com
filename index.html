@@ -446,6 +446,7 @@ footer .small{grid-column:1 / -1;border-top:1px solid #3a3835;padding-top:16px;f
 [data-view=about] .help h3{margin-bottom:10px}
 .help .k{font-size:14px;color:var(--soft);margin:4px 0 12px}
 .help p{margin:0 0 12px;font-size:15.5px}
+.help .cert{font-size:14px;color:var(--soft);margin-top:4px}
 .help .proof{border-left:2px solid var(--dot);padding-left:12px;font-size:15px;margin-top:24px}
 .help-sum{font-family:Newsreader,Georgia,serif;font-weight:300;font-size:clamp(20px,2vw,26px);line-height:1.3;margin:clamp(24px,3vw,36px) 0 0;max-width:34em}
 @media (max-width:800px){.help{grid-template-columns:minmax(0,1fr)}}
@@ -490,6 +491,41 @@ footer .small{grid-column:1 / -1;border-top:1px solid #3a3835;padding-top:16px;f
 .res-callout:hover .arr{transform:translateX(4px)}
 .skills b{display:block;font-weight:500;font-size:14px;color:var(--soft);margin-bottom:4px}
 .skills+.skills{margin-top:18px}
+
+.res-dl{display:inline-flex;align-items:center;gap:8px}
+@media print{
+  @page{size:letter;margin:9mm 12mm}
+  html,body{background:#fff}
+  .print-only{display:block!important}
+  .skip,.top,footer,.res-callout,.res-dl,.band,.art-head h1{display:none!important}
+  .wrap{max-width:none;padding-inline:0}
+  .art-head{padding:0 0 3mm}
+  .print-name{font-family:Newsreader,Georgia,serif;font-weight:300;font-size:21pt;line-height:1.1;margin:0}
+  .art-head .meta{margin-top:2mm!important;font-size:9.5pt;gap:4px 18px!important}
+  .art-head .meta a[href*="linkedin"]{font-size:0}
+  .art-head .meta a[href*="linkedin"]::after{content:"linkedin.com/in/tylergindraux";font-size:9.5pt}
+  .art-head .meta::after{content:"tylergindraux.com"}
+  a{color:inherit;text-decoration:none}
+  [data-view=resume] .lab{margin:3.5mm 0 0.5mm!important;padding:0!important;font-size:9pt;break-after:avoid}
+  [data-view=resume] .lab-h{font-size:9pt!important}
+  .roles li{grid-template-columns:28mm minmax(0,1fr);gap:0 5mm;padding:2mm 0;break-inside:auto}
+  .roles .when{grid-column:1!important;font-size:8.5pt}
+  .roles .what{grid-column:2!important}
+  .roles h3{font-size:12pt}
+  .roles .ladder li+li h3{font-size:10.5pt}
+  .roles .ladder span,.roles .eng span{font-size:8.5pt}
+  .roles .ladder li{margin-bottom:0.8mm}
+  .roles .org{font-size:8.5pt;margin:0.5mm 0 1mm}
+  .roles p{font-size:9pt;line-height:1.35;max-width:none}
+  .roles .eng{margin-top:2mm;padding-top:1.5mm;break-inside:avoid;break-after:avoid}
+  .roles .eng h4{font-size:11pt}
+  .roles .eng h4 .role{font-size:8.5pt}
+  .roles .pts{margin-top:1mm;max-width:none}
+  .roles .pts li{font-size:9pt;line-height:1.32;margin:0 0 0.4mm;break-inside:avoid}
+  .skills{font-size:9pt;max-width:none}
+  .skills b{font-size:8.5pt;margin-bottom:0}
+  .skills+.skills{margin-top:1.2mm}
+}
 </style>
 </head>
 <body>
@@ -1867,7 +1903,7 @@ footer .small{grid-column:1 / -1;border-top:1px solid #3a3835;padding-top:16px;f
     <div class="help">
       <div><h3>Strategy</h3><p>I help organizations work out which problems matter most, and get people aligned on where to start.</p></div>
       <div><h3>Service design</h3><p>I map how people, processes, policy and technology fit together, so a service works for the people using it and the staff running it.</p></div>
-      <div><h3>Product</h3><p>From defining an MVP to prioritizing the backlog, I lead teams to deliver work that’s measured by outcomes.</p></div>
+      <div><h3>Product</h3><p>From defining an MVP to prioritizing the backlog, I lead teams to deliver work that’s measured by outcomes.</p><p class="cert">Certified ScrumMaster (CSM)</p></div>
     </div>
   </div>
   <div class="wrap">
@@ -1886,15 +1922,18 @@ footer .small{grid-column:1 / -1;border-top:1px solid #3a3835;padding-top:16px;f
 <!-- RÉSUMÉ -->
 <div class="view" data-view="resume">
   <div class="wrap art-head">
+    <p class="print-only print-name" style="display:none">Tyler Gindraux</p>
     <h1>Resume</h1>
     <a class="res-callout" href="#testimonials"><span class="arr" aria-hidden="true"></span><span class="lk">Hear from people I’ve worked with</span></a>
-    <div class="meta" style="display:flex;gap:12px 28px;flex-wrap:wrap;align-items:center;margin-top:24px"><a href="mailto:tylergindraux@gmail.com">tylergindraux@gmail.com</a><a href="https://www.linkedin.com/in/tylergindraux/">LinkedIn</a></div>
+    <div class="meta" style="display:flex;gap:12px 28px;flex-wrap:wrap;align-items:center;margin-top:24px"><a href="mailto:tylergindraux@gmail.com">tylergindraux@gmail.com</a><a href="https://www.linkedin.com/in/tylergindraux/">LinkedIn</a><a class="res-dl" href="tyler-gindraux-resume.pdf" download>Download PDF</a></div>
   </div>
   <div class="wrap">
     <div class="lab" style="border-top:0;padding-top:0"><h2 class="lab-h">Experience</h2></div>
     <ul class="roles" id="roles"></ul>
     <div class="lab" style="margin-top:clamp(40px,6vw,72px);border-top:0;padding-top:0"><h2 class="lab-h">Education</h2></div>
     <ul class="roles" id="edu"></ul>
+    <div class="lab" style="margin-top:clamp(40px,6vw,72px);border-top:0;padding-top:0"><h2 class="lab-h">Certifications</h2></div>
+    <ul class="roles" id="certs"></ul>
     <div class="lab" style="margin-top:clamp(40px,6vw,72px);border-top:0;padding-top:0"><h2 class="lab-h">Skills</h2></div>
     <p class="skills"><b>Product</b> Product strategy, product discovery, roadmapping, prioritization, backlog management, requirements analysis, success metrics, Agile delivery</p>
     <p class="skills"><b>Service design and research</b> Service blueprinting, journey mapping, user research, usability testing, participatory design, content design, accessibility</p>
@@ -1972,7 +2011,7 @@ const quotes = [
   ["Kind, thoughtful, empathetic and insightful.", "Jess Newell", "Service Designer"],
   ["Thank god we had Tyler on our team for those 2 years.", "Federal Government Client", ""],
   ["She documented complex business rules in plain language that I’m still referencing to this day.", "Federal Government Client", ""],
-  ["You’ll become a better person with Tyler on your team. She’ll be the role model you want to follow.", "Federal Government Client", ""],
+  ["She synthesized multiple rounds of user research and other sources to connect design decisions to our product vision.", "Federal Government Client", ""],
   ["You remind me of Carmy from The Bear. Not in a crashing-out-in-the-walk-in-refrigerator way, but in the way he’s __diligent, creative, and a really great chef.__", "Federal Government Client", ""],
   ["You’ve contributed so much to this work here, and [future government staff] will be lucky to benefit from all your research insights.", "Federal Government Client", ""],
   ["Thank you for helping us carve a path through a lot of uncertainty this year!", "Federal Government Client", ""],
@@ -1985,7 +2024,7 @@ const quotes = [
   ["Her ability to navigate such hard conversations is unrivaled.", "Partner on a Federal Government Project", ""],
   ["Bringing Tyler on to Ask VA was probably one of the best decisions we’ve ever made.", "Partner on a Federal Government Project", ""],
   ["An amazing talent for creating **order from chaos.**", "Joseph Hall", "Lead Engineer", 1],
-  ["She synthesized multiple rounds of user research and other sources to __connect design decisions to our product vision.__", "Federal Government Client", "", 1]
+  ["You’ll become a better person with Tyler on your team. She’ll be __the role model you want to follow.__", "Federal Government Client", "", 1]
 ];
 const roles = [
   {when:"October 2022 – present", title:"Staff Researcher and Designer", org:"Blue Tiger", link:"Blue Tiger", url:"https://bluetiger.digital",
@@ -2037,6 +2076,9 @@ const education = [
   {when:"2017 – 2019", title:"MA Industrial Design", org:"University of the Arts London, Central Saint Martins"},
   {when:"2012 – 2016", title:"BSc Economics and International Development", org:"Tulane University"}
 ];
+const certs = [
+  {when:"2026", title:"Certified ScrumMaster (CSM)", org:"Scrum Alliance"}
+];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const built = projects.map(p=>p.id);
 const href = p => built.includes(p.id) ? "#"+p.id : live + "/projects/" + p.id;
@@ -2056,12 +2098,13 @@ const featured = [32].map(i=>quotes[i]);
 $("homeQuotes").innerHTML = featured.map(quoteFig).join("");
 $("homeQuote2").innerHTML = quoteFig(quotes[0]);
 
-const order = [0, 1, 20, 12, 32, 2, 31, 23, 27, 33, 9, 5, 3, 24, 19, 15, 21, 8, 25, 11, 6, 13, 26, 29, 10, 14, 4, 16, 7, 17, 30, 18, 22, 28];
+const order = [0, 1, 20, 9, 32, 5, 31, 23, 27, 33, 12, 2, 3, 24, 19, 15, 21, 8, 25, 11, 6, 13, 26, 29, 10, 14, 4, 16, 7, 17, 30, 18, 22, 28];
 const feat = {0:"feat feat-a",33:"feat feat-d",21:"feat feat-b",29:"feat feat-c",30:"feat feat-e"};
 $("allQuotes").innerHTML = order.map(i=>{const q=quotes[i];const cls=feat[i]||(q[0].replace(/\*/g,"").length<56?"short":"");return `<figure class="${cls}"><blockquote>“${esc(q[0].replace(/\*\*/g,"")).replace(/__(.+?)__/g,"<strong>$1</strong>")}”</blockquote><figcaption>${feat[i]?'<span class="ast" aria-hidden="true"></span>':""}${q[2]?`<b>${esc(q[1])}</b> <span>${esc(q[2])}</span>`:`<span>${esc(q[1])}</span>`}</figcaption></figure>`}).join("");
 const linkFirst = (d,t,u) => { const e=esc(d), et=esc(t), i=e.indexOf(et); return i<0?e:e.slice(0,i)+`<a href="${esc(u)}">${et}</a>`+e.slice(i+et.length); };
 $("roles").innerHTML = roles.map(r=>`<li><div class="when">${esc(r.when)}</div><div class="what">${r.ladder?`<ol class="ladder">${r.ladder.map(l=>`<li><h3>${esc(l[0])}</h3><span>${esc(l[1])}</span></li>`).join("")}</ol>`:`<h3>${esc(r.title)}</h3>`}<p>${linkFirst(r.desc,r.link,r.url)}</p>${r.groups?r.groups.map(g=>`<div class="eng"><h4>${(([a,b])=>esc(a)+(b?`<span class="sr-only">, </span><span class="role">${esc(b)}</span>`:""))(g.h.split(" · "))}</h4><span>${esc(g.y)}</span></div><ul class="pts">${g.pts.map(p=>`<li>${esc(p)}</li>`).join("")}</ul>`).join(""):`<ul class="pts">${r.pts.map(p=>`<li>${esc(p)}</li>`).join("")}</ul>`}</div></li>`).join("");
 $("edu").innerHTML = education.map(e=>`<li><div class="when">${esc(e.when)}</div><div class="what"><h3>${esc(e.title)}</h3><div class="org">${esc(e.org)}</div></div></li>`).join("");
+$("certs").innerHTML = certs.map(e=>`<li><div class="when">${esc(e.when)}</div><div class="what"><h3>${esc(e.title)}</h3><div class="org">${esc(e.org)}</div></div></li>`).join("");
 
 let byYear = {};
 posts.forEach(p => { const y = p[1].slice(0,4); (byYear[y] ||= []).push(p); });
